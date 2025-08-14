@@ -1,0 +1,76 @@
+<form action="/apply" method="post">
+  <h1>Private School Application Form</h1>
+
+  <fieldset>
+    <legend>Parent/Guardian</legend>
+
+    <label for="pg-first">First name *</label>
+    <input id="pg-first" name="parent_first_name" type="text" autocomplete="given-name" required>
+
+    <label for="pg-last">Last name *</label>
+    <input id="pg-last" name="parent_last_name" type="text" autocomplete="family-name" required>
+  </fieldset>
+
+  <fieldset>
+    <legend>Student</legend>
+
+    <label for="student-age">How old will your child be at the start of the school year? *</label>
+    <input id="student-age" name="student_age" type="number" min="1" max="20" inputmode="numeric" required>
+
+    <label for="child-first">Child first name *</label>
+    <input id="child-first" name="child_first_name" type="text" autocomplete="given-name" required>
+
+    <label for="child-last">Child last name *</label>
+    <input id="child-last" name="child_last_name" type="text" autocomplete="family-name" required>
+
+    <label for="prev-school">The school they come from</label>
+    <input id="prev-school" name="previous_school" type="text" autocomplete="organization">
+  </fieldset>
+
+  <fieldset>
+    <legend>Home address</legend>
+
+    <label for="addr1">Street Address *</label>
+    <input id="addr1" name="address_line1" type="text" autocomplete="address-line1" required>
+
+    <label for="addr2">Street Address Line 2</label>
+    <input id="addr2" name="address_line2" type="text" autocomplete="address-line2">
+
+    <label for="city">City *</label>
+    <input id="city" name="address_city" type="text" autocomplete="address-level2" required>
+
+    <label for="region">Region/State</label>
+    <input id="region" name="address_region" type="text" autocomplete="address-level1">
+
+    <label for="postal">Postal / Zip Code *</label>
+    <input id="postal" name="postal_code" type="text" inputmode="numeric" autocomplete="postal-code" required>
+
+    <label for="country">Country *</label>
+    <select id="country" name="country" autocomplete="country-name" required>
+      <option value="">Select a country</option>
+      <option value="Romania" selected>Romania</option>
+      <option value="United Kingdom">United Kingdom</option>
+      <option value="United States">United States</option>
+      <option value="Canada">Canada</option>
+      <option value="Germany">Germany</option>
+      <option value="France">France</option>
+      <!-- add others as needed -->
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend>Contact</legend>
+
+    <label for="phone">Phone number *</label>
+    <input id="phone" name="phone" type="tel" inputmode="tel"
+           pattern="[0-9+\-\s()]{7,20}" autocomplete="tel" required
+           aria-describedby="phone-hint">
+    <small id="phone-hint">Digits, spaces, +, -, and parentheses allowed.</small>
+
+    <label for="email">Email address *</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+  </fieldset>
+
+  <button type="submit">Submit Application</button>
+  <p><small>Fields marked * are required.</small></p>
+</form>
